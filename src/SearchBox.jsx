@@ -1,9 +1,16 @@
 import React from 'react'
 
-const SearchBox = () => {
+const SearchBox = ({ searchField, searchChange }) => {
     return (
         <section className="pa2">
-            <input className="pa3 ba b--green bg-lightest-blue" type="search" placeholder="search robots" name="" id="" />
+            <input 
+                className="pa3 ba b--green bg-lightest-blue" 
+                type="search" 
+                placeholder="search robots" 
+                name="" 
+                id=""
+                onChange={searchChange}
+                />
 
         </section>
     )
