@@ -12,6 +12,6 @@ export default defineConfig({
     lightningcss: {
       errorRecovery: true
     },
-
-   base: '/RobotFriends/',
-}})
+  },
+  base: '/RobotFriends/',
+})
